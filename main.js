@@ -172,7 +172,7 @@
   if (dockConsultTrigger) {
     dockConsultTrigger.addEventListener('click', () => {
       collapseSideDock();
-      openDrawer();
+      openConsultDrawer();
     });
   }
 
